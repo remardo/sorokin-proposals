@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kp.sorokintech.ru/sitemap.xml
